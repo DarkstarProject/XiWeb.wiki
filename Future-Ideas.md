@@ -1,11 +1,11 @@
 Here's a list of future ideas that may be implemented.
 
-* Mob Info Page
-* Admin Management Page
-* DDoS Protection and Security Improvements
-* Community Calendar
-* Character Creation from XIWeb
-* Linkshell Chat
-* Interactive Maps of Zones
-* Move News to XIWeb database
-* Email notifications of in-game events
+* Mob Info Page - (high, can get rid of moblist.php)
+* Admin Management Page (high)
+* DDoS Protection and Security Improvements (med)
+* Community Calendar (med)
+* Character Creation from XIWeb (low)
+* Linkshell Chat (very low, will require significant changes to dsp core)
+* Interactive Maps of Zones (low)
+* Move News to XIWeb database (med)
+* Email notifications of in-game events (very low, will require changes to dsp core)
