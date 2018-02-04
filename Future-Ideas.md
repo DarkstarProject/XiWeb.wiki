@@ -9,3 +9,4 @@ Here's a list of future ideas that may be implemented.
 * Interactive Maps of Zones (low)
 * Move News to XIWeb database (med)
 * Email notifications of in-game events (very low, will require changes to dsp core)
+* Page showing spawns of NMs on the server (is NM is currently spawned or how long until next spawn)
